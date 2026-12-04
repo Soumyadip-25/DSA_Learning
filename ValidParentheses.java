@@ -1,7 +1,7 @@
-Valid Parentheses
-Topic: Stack
+// Valid Parentheses
+// Topic: Stack
 
-Problem: Given a string containing (), {}, and [], determine whether the brackets are balanced.
+// Problem: Given a string containing (), {}, and [], determine whether the brackets are balanced.
 
 import java.util.Scanner;
 import java.util.Stack;
